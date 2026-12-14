@@ -15,11 +15,4 @@
   <img src="https://www.gitskins.com/api/section/atlas-about?username=pushkar370&mode=dark&v=2026-11-11" width="100%" alt="About Pushkar Thakare: Open-source maintainer" />
 </picture>
 
-</picture></a> <a href="https://github.com/Pushkar370/AI-ChatBot"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=pushkar370&i=3&r=AI-ChatBot&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=pushkar370&i=3&r=AI-ChatBot&mode=dark&v=2026-11-11" width="49%" alt="AI-ChatBot: A LangChain + Mistral AI chatbot with switchable personalities (angry, funny, sad, friendly, professional). Available as a terminal CLI and a Streamlit web app." /></picture></a>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=pushkar370&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=pushkar370&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
-
 
